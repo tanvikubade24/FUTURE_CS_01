@@ -29,3 +29,25 @@ to steal sensitive information.
 ## 5. Conclusion
 Awareness and careful email handling
 help prevent phishing attacks.
+
+## 6. Practical Examples
+
+### Example 1: Fake Fax Email
+- Do not open unexpected attachments.
+- Verify the sender before downloading files.
+
+### Example 2: Fake Voice Message
+- Be careful with unexpected voicemail notifications.
+- Avoid downloading unknown audio attachments.
+
+## 7. Employee Do's and Don'ts
+
+### Do's
+- Verify email senders.
+- Report suspicious emails.
+- Use Multi-Factor Authentication.
+
+### Don'ts
+- Do not click suspicious links.
+- Do not download unknown attachments.
+- Never share passwords or OTPs.
