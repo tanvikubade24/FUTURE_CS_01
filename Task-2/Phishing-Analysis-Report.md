@@ -31,3 +31,37 @@ and analyzing phishing emails.
 ## 6. Conclusion
 This project helps improve email
 security awareness and phishing detection
+## 7. Sample Email Analysis
+
+### Sample 1: Fax Email
+- Email Type: Fax Notification
+- Brand Used: SharePoint / MetroFax
+- Message: New fax notification
+- Attachment: PDF file
+- Risk: Suspicious
+- Indicators:
+  - Unexpected attachment
+  - Request to open attached file
+  - Sender identity needs verification
+
+### Sample 2: Voice Message Email
+- Sender: noreply@target.example.com
+- Brand Used: Office 365
+- Message: New voice message notification
+- Attachment: Audio file
+- Risk: Suspicious
+- Indicators:
+  - Unexpected voice message
+  - Attachment download request
+  - Sender identity needs verification
+
+## 8. Security Recommendations
+- Verify the sender before opening attachments.
+- Avoid downloading unexpected files.
+- Never share passwords or OTPs.
+- Report suspicious emails to IT security.
+
+## 9. Conclusion
+This project demonstrates basic phishing
+email analysis and security awareness.
+Both samples require further verification.
